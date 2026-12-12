@@ -3,9 +3,6 @@
 Potion Network'ün **Titanyum PVP** sunucuları için üretilmiş özel Minecraft
 launcher'ı.
 
-> Bu depoda şu an yalnızca lisans ve dokümantasyon bulunuyor; launcher'ın
-> kaynak/binary dağıtımı ileride buradan yapılacak.
-
 ## Lisans
 
 Bu proje [CC BY-NC-ND 4.0](LICENSE) ile lisanslanmıştır: atıfta bulunarak
